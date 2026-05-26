@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manuskrypt Wojnicza</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia, serif;
+}
+
+body{
+background:linear-gradient(180deg,#05070d,#0b1220,#070a10);
+color:#d7dde8;
+line-height:1.8;
+}
+
+/* HEADER */
+header{
+padding:60px 20px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+letter-spacing:2px;
+text-transform:uppercase;
+color:#e6e9ef;
+display:inline-block;
+padding:12px 22px;
+
+border:1px solid rgba(200,200,220,0.3);
+border-radius:10px;
+
+background:rgba(10,15,25,0.6);
+backdrop-filter:blur(10px);
+
+box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+
+/* LAYOUT */
+.wrapper{
+display:flex;
+gap:40px;
+padding:40px;
+align-items:flex-start;
+}
+
+/* LEFT IMAGES */
+.left{
+flex:1;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.left img{
+width:100%;
+border-radius:12px;
+border:1px solid rgba(180,190,210,0.25);
+box-shadow:0 0 25px rgba(0,0,0,0.6);
+filter:contrast(1.05) brightness(0.9);
+transition:0.3s;
+}
+
+.left img:hover{
+transform:scale(1.03);
+}
+
+/* RIGHT CONTENT */
+.right{
+flex:2;
+background:rgba(12,16,28,0.75);
+border:1px solid rgba(180,190,210,0.2);
+border-radius:14px;
+padding:35px;
+
+box-shadow:
+0 0 25px rgba(0,0,0,0.7),
+inset 0 0 40px rgba(255,255,255,0.03);
+}
+
+/* TEXT */
+h2{
+color:#b9c7e6;
+margin:25px 0 12px;
+font-size:1.8rem;
+border-left:3px solid #7aa2ff;
+padding-left:10px;
+}
+
+p{
+margin-bottom:18px;
+color:#d3d9e6;
+}
+
+ul{
+margin-left:25px;
+color:#c9d3ea;
+}
+
+li{
+margin-bottom:8px;
+}
+
+/* FACT */
+.fact{
+background:rgba(0,0,0,0.4);
+border-left:4px solid #7aa2ff;
+padding:18px;
+margin:25px 0;
+border-radius:8px;
+color:#cfd8ff;
+}
+
+/* BUTTON */
+a{
+display:inline-block;
+margin-top:20px;
+padding:10px 16px;
+background:#7aa2ff;
+color:#0b0f18;
+text-decoration:none;
+border-radius:6px;
+font-weight:bold;
+transition:0.3s;
+}
+
+a:hover{
+background:#a8c1ff;
+transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+color:#9aa6c2;
+margin-top:40px;
+font-size:0.9rem;
+border-top:1px solid rgba(180,190,210,0.15);
+}
+
+/* MOBILE */
+@media(max-width:900px){
+.wrapper{
+flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Manuskrypt Wojnicza</h1>
+</header>
+
+<div class="wrapper">
+
+<!-- LEFT SIDE IMAGES -->
+<div class="left">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Voynich_manuscript_bathtub2_example_78r_cropped.jpg/250px-Voynich_manuscript_bathtub2_example_78r_cropped.jpg" alt="manuscript 1">
+<img src="https://ciekawe.org/wp-content/uploads/2016/05/slide15-728x546.jpg" alt="manuscript 2">
+</div>
+
+<!-- RIGHT CONTENT -->
+<div class="right">
+
+<h2>📘 Czym jest Manuskrypt?</h2>
+
+<p>
+Manuskrypt Wojnicza to jedna z najbardziej tajemniczych książek w historii ludzkości,
+napisana w nieznanym systemie pisma.
+</p>
+
+<p>
+Pomimo wielu badań, tekst pozostaje nieczytelny — nawet dla nowoczesnych algorytmów.
+</p>
+
+<h2>📜 Historia</h2>
+
+<p>
+Odkryty w 1912 roku przez Wilfrida Voynicha, manuskrypt pochodzi prawdopodobnie z XV wieku.
+Jego autor pozostaje nieznany.
+</p>
+
+<div class="fact">
+<b>Archiwum:</b> Dokument nie został nigdy jednoznacznie odczytany.
+</div>
+
+<h2>🧠 Zawartość</h2>
+
+<ul>
+<li>nieznane rośliny</li>
+<li>mapy astronomiczne</li>
+<li>ilustracje medyczne</li>
+<li>systemy symboliczne</li>
+<li>tajemnicze sceny wodne</li>
+</ul>
+
+<h2>🔍 Teorie</h2>
+
+<ul>
+<li>zakodowany podręcznik naukowy</li>
+<li>dzieło alchemiczne</li>
+<li>mistyfikacja historyczna</li>
+<li>tekst astrologiczny</li>
+<li>nieznany język cywilizacji</li>
+</ul>
+
+<h2>❓ Status</h2>
+
+<p>
+Manuskrypt Wojnicza pozostaje jednym z największych nierozwiązanych problemów kryptografii.
+</p>
+
+<a href="index.html">Powrót</a>
+
+</div>
+
+</div>
+
+<footer>
+Archiwum: nieodczytane dokumenty historii
+</footer>
+
+</body>
+</html>

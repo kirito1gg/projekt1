@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niewyjaśnione zagadki starożytności</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Georgia, serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #1a120b, #3b2f2f);
+            color: #f5deb3;
+            line-height: 1.6;
+        }
+
+        header {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/e/e3/Kheops-Pyramid.jpg') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 4rem;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            border: 3px solid gold;
+            border-radius: 15px;
+            color: gold;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 10px 15px;
+        }
+
+        nav ul li a {
+            color: gold;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: white;
+        }
+
+        section {
+            max-width: 1400px;
+            margin: auto;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .mystery {
+            background: linear-gradient(145deg, rgba(255,215,0,0.18), rgba(43,29,14,0.8));
+            border: 2px solid gold;
+            border-radius: 20px;
+            min-height: 280px;
+            aspect-ratio: 1 / 1;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            box-shadow: 
+                8px 8px 18px rgba(0,0,0,0.6),
+                inset 2px 2px 8px rgba(255,255,255,0.15),
+                inset -3px -3px 8px rgba(0,0,0,0.35);
+            transition: all 0.4s ease;
+        }
+
+        .mystery:hover {
+            transform: translateY(-12px) scale(1.03);
+        }
+
+        .mystery:nth-child(10) {
+            grid-column: span 3;
+            min-height: 220px;
+            aspect-ratio: auto;
+        }
+
+        .mystery h2 {
+            color: gold;
+            margin-bottom: 10px;
+        }
+
+        .theory {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: rgba(0,0,0,0.3);
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #2b1d0e;
+            padding: 20px;
+            margin-top: 40px;
+            color: gold;
+        }
+
+        @media(max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Niewyjaśnione zagadki starożytności</h1>
+    </header>
+
+<nav>
+    <ul>
+        <li><a href="pyramids.html" target="_blank">Piramidy w Gizie</a></li>
+        <li><a href="moai.html" target="_blank">Moai z Wyspy Wielkanocnej</a></li>
+        <li><a href="stonehenge.html" target="_blank">Stonehenge</a></li>
+        <li><a href="mechanism.html" target="_blank">Mechanizm z Antykithiry</a></li>
+        <li><a href="nazca.html" target="_blank">Linie Nazca</a></li>
+        <li><a href="voynich.html" target="_blank">Rękopis Wojnicza</a></li>
+        <li><a href="battery.html" target="_blank">Bateria z Bagdadu</a></li>
+        <li><a href="pumapunku.html" target="_blank">Pumapunku</a></li>
+        <li><a href="sphinx.html" target="_blank">Sfinks w Gizie</a></li>
+        <li><a href="maya.html" target="_blank">Zniknięcie cywilizacji Majów</a></li>
+    </ul>
+</nav>
+
+<section>
+    <div class="mystery">
+        <h2>1. Piramidy w Gizie</h2>
+        <p>Jedna z największych zagadek starożytnego świata.</p>
+        <a href="pyramids.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>2. Moai z Wyspy Wielkanocnej</h2>
+        <p>Gigantyczne posągi, których pochodzenie nadal zadziwia świat.</p>
+        <a href="moai.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>3. Stonehenge</h2>
+        <p>Megalityczna budowla o nieznanym przeznaczeniu.</p>
+        <a href="stonehenge.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>4. Mechanizm z Antykithiry</h2>
+        <p>Technologia, która wyprzedziła swoją epokę.</p>
+        <a href="mechanism.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>5. Linie Nazca</h2>
+        <p>Gigantyczne rysunki widoczne tylko z powietrza.</p>
+        <a href="nazca.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>6. Rękopis Wojnicza</h2>
+        <p>Księga, której nikt nie potrafi rozszyfrować.</p>
+        <a href="vojnicz.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>7. Bateria z Bagdadu</h2>
+        <p>Możliwe źródło elektryczności w starożytności.</p>
+        <a href="battery.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>8. Pumapunku</h2>
+        <p>Idealnie obrobione kamienie bez nowoczesnych technologii.</p>
+        <a href="pumapunku.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>9. Sfinks w Gizie</h2>
+        <p>Tajemniczy strażnik pustyni.</p>
+        <a href="sphinx.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+
+    <div class="mystery">
+        <h2>10. Zniknięcie cywilizacji Majów</h2>
+        <p>Nagły upadek wielkiej cywilizacji.</p>
+        <a href="maya.html" target="_blank">Dowiedz się więcej</a>
+    </div>
+</section>
+
+<style>
+.mystery a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: gold;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.mystery a:hover {
+    background-color: white;
+    color: #2b1d0e;
+}
+</style>
+
+<footer>
+    <p>Yevhen Plaksa | Dmytro Dmytrukha | Vladyslav Onyshenko | Projekt edukacyjny</p>
+</footer>
+
+</body>
+</html>

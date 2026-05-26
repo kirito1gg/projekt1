@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bateria z Bagdadu</title>
+
+<style>
+    
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Georgia, serif;
+}
+
+body{
+  background:#1a120b;
+  color:#f5deb3;
+  line-height:1.8;
+}
+
+/* HERO */
+header{
+  height:70vh;
+  
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+header::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+
+header h1{
+  position:relative;
+  font-size:3rem;
+  color:gold;
+  padding:20px 30px;
+  border:1px solid rgba(255,215,0,0.6);
+  border-radius:12px;
+  background:rgba(0,0,0,0.5);
+}
+
+/* LAYOUT WITH SIDES */
+.wrapper{
+  display:grid;
+  grid-template-columns: 1fr 900px 1fr;
+  gap:20px;
+  align-items:start;
+  max-width:1400px;
+  margin: -60px auto 40px;
+  padding:0 20px;
+}
+
+/* SIDE IMAGES */
+.side{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  position:sticky;
+  top:30px;
+}
+
+.side img{
+  width:100%;
+  border-radius:14px;
+  border:1px solid rgba(255,215,0,0.25);
+  opacity:0.9;
+  transition:0.3s;
+}
+
+.side img:hover{
+  opacity:1;
+  transform:scale(1.02);
+}
+
+/* CARD */
+.card{
+  background:rgba(59,47,47,0.75);
+  backdrop-filter: blur(6px);
+  border:1px solid rgba(255,215,0,0.25);
+  border-radius:18px;
+  padding:50px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* TYPO */
+h2{
+  color:gold;
+  margin:30px 0 12px;
+  font-size:1.6rem;
+}
+
+p{
+  margin-bottom:16px;
+}
+
+ul{
+  margin-left:25px;
+}
+
+li{
+  margin-bottom:8px;
+}
+
+.fact{
+  margin:25px 0;
+  padding:20px;
+  border-left:3px solid gold;
+  background:rgba(0,0,0,0.35);
+  border-radius:10px;
+}
+
+/* BUTTON */
+a{
+  display:inline-block;
+  margin-top:30px;
+  padding:12px 20px;
+  background:gold;
+  color:#1a120b;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+a:hover{
+  background:#fff3b0;
+  transform:translateY(-2px);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  color:rgba(245,222,179,0.7);
+}
+
+/* RESPONSIVE */
+@media (max-width:1100px){
+  .wrapper{
+    grid-template-columns:1fr;
+  }
+
+  .side{
+    flex-direction:row;
+    position:static;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bateria z Bagdadu</h1>
+</header>
+
+<div class="wrapper">
+
+  <!-- LEFT IMAGES -->
+  <div class="side">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Ironie_pile_Bagdad.jpg" alt="Bagdad Battery">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx77Z3RhIZZvHDG3hb9Ojrgtl6wK7LSgXD9w&s" alt="Rekonstrukcja baterii">
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <section>
+  <div class="card">
+
+  <h2>📜 Czym jest ten artefakt?</h2>
+  <p>
+  Bateria z Bagdadu to znalezisko archeologiczne z terenu dzisiejszego Iraku.
+  Składa się z glinianego naczynia, miedzianego cylindra i żelaznego pręta.
+  </p>
+
+  <p>
+  Jej konstrukcja jest tak nietypowa, że wielu badaczy uważa,
+  iż może przypominać prymitywną baterię elektryczną.
+  </p>
+
+  <h2>⚙️ Budowa</h2>
+  <p>
+  Wewnątrz naczynia znajduje się metalowy cylinder,
+  w który włożony jest żelazny pręt.
+  Po wlaniu płynu kwaśnego (np. octu) może powstać napięcie elektryczne.
+  </p>
+
+  <div class="fact">
+  <b>Fakt:</b> Eksperymenty wykazały możliwość wytworzenia około 1 wolta napięcia.
+  </div>
+
+  <h2>🧪 Hipotezy</h2>
+  <ul>
+    <li>Prosty element galwaniczny</li>
+    <li>Przedmiot rytualny</li>
+    <li>Narzędzie medyczne</li>
+    <li>Po prostu pojemnik</li>
+  </ul>
+
+  <h2>❓ Tajemnica</h2>
+  <p>
+  Brak dowodów na masowe użycie elektryczności w starożytności.
+  Dlatego funkcja artefaktu pozostaje niejasna.
+  </p>
+
+  <a href="homepage.html">Powrót na stronę główną</a>
+
+  </div>
+  </section>
+
+  <!-- RIGHT IMAGES -->
+  <div class="side">
+    <img src="badad.png" alt="Artefakt">
+    <img src="https://gfx.antyradio.pl/var/antyradio/storage/images/media/images/bateria-z-bagdadu3/10864047-1-pol-PL/Bateria-z-Bagdadu.jpg" alt="Rekonstrukcja">
+  </div>
+
+</div>
+
+<footer>Nie wyjaśnione zagadki starożytności</footer>
+
+</body>
+</html>

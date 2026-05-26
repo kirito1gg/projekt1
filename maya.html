@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cywilizacja Majów</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia,serif;
+}
+
+body{
+color:#f3e7d3;
+background:
+linear-gradient(135deg, rgba(10,20,18,0.95), rgba(25,40,35,0.9)),
+url('https://upload.wikimedia.org/wikipedia/commons/8/89/Chichen_Itza_3.jpg') center/cover no-repeat fixed;
+}
+
+/* ОБЩИЙ ЛЕЙАУТ */
+.wrapper{
+display:flex;
+gap:40px;
+padding:70px;
+align-items:flex-start;
+}
+
+/* ЛЕВАЯ ПАНЕЛЬ */
+.panel{
+flex:1;
+max-width:850px;
+padding:45px;
+background:rgba(10,15,14,0.72);
+border-left:5px solid #ffb347;
+border-radius:14px;
+
+box-shadow:
+0 0 25px rgba(255,179,71,0.25),
+0 0 80px rgba(0,255,200,0.08);
+
+backdrop-filter: blur(10px);
+}
+
+/* ЗАГОЛОВОК */
+h1{
+font-size:3rem;
+color:#ffb347;
+margin-bottom:25px;
+letter-spacing:2px;
+text-shadow:0 0 10px rgba(255,179,71,0.25);
+}
+
+section{
+margin-bottom:20px;
+padding-bottom:12px;
+border-bottom:1px solid rgba(255,179,71,0.15);
+}
+
+h2{
+color:#76e4c8;
+margin-bottom:8px;
+}
+
+p,li{
+opacity:0.95;
+}
+
+ul{margin-left:20px;}
+
+.fact{
+margin-top:10px;
+padding:12px;
+background:rgba(255,179,71,0.08);
+border-left:4px solid #ffb347;
+border-radius:8px;
+}
+
+/* КНОПКА */
+a{
+display:inline-block;
+margin-top:20px;
+padding:12px 18px;
+background:#ffb347;
+color:#1a120c;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+}
+
+a:hover{
+background:#fff;
+transform:scale(1.05);
+}
+
+/* ПРАВАЯ ГАЛЕРЕЯ */
+.gallery{
+width:380px;
+display:flex;
+flex-direction:column;
+gap:25px;
+position:sticky;
+top:40px;
+}
+
+.city-card{
+position:relative;
+border-radius:14px;
+overflow:hidden;
+border:1px solid rgba(255,179,71,0.3);
+box-shadow:0 0 25px rgba(0,0,0,0.6);
+transition:0.3s;
+}
+
+.city-card:hover{
+transform:scale(1.03);
+box-shadow:0 0 35px rgba(255,179,71,0.2);
+}
+
+.city-card img{
+width:100%;
+height:240px;
+object-fit:cover;
+display:block;
+filter:contrast(1.1) saturate(1.1);
+}
+
+.city-card span{
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+padding:12px;
+background:linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+color:#ffb347;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+/* ФУТЕР */
+footer{
+text-align:center;
+padding:20px;
+color:#ffb347;
+background:rgba(10,10,10,0.7);
+border-top:1px solid rgba(255,179,71,0.3);
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<!-- ЛЕВО -->
+<div class="panel">
+
+<h1>Cywilizacja Majów</h1>
+
+<section>
+<h2>🏛 Wielka cywilizacja</h2>
+<p>Majowie stworzyli jedną z najbardziej zaawansowanych cywilizacji Ameryki.</p>
+</section>
+
+<section>
+<h2>📅 Kalendarz</h2>
+<p>Ich system kalendarzowy był niezwykle precyzyjny.</p>
+
+<div class="fact">
+<b>Fakt:</b> Majowie używali pojęcia zera.
+</div>
+</section>
+
+<section>
+<h2>🏙 Miasta</h2>
+<ul>
+<li>Chichén Itzá</li>
+<li>Tikal</li>
+<li>Palenque</li>
+<li>Copán</li>
+</ul>
+</section>
+
+<section>
+<h2>🌪 Zniknięcie</h2>
+<p>Wiele miast zostało opuszczonych z nieznanych powodów.</p>
+</section>
+
+<section>
+<h2>❓ Tajemnica</h2>
+<p>Ich potomkowie nadal żyją w Ameryce Środkowej.</p>
+</section>
+
+<a href="homepage.html">Powrót</a>
+
+</div>
+
+<!-- ПРАВО -->
+<div class="gallery">
+
+<div class="city-card">
+<img src="https://podroztrwa.pl/wp-content/uploads/2021/10/pyramid-g6358b8891_1920-min.jpg" alt="Chichen Itza">
+<span>Chichén Itzá</span>
+</div>
+
+<div class="city-card">
+<img src="https://www.visitcentroamerica.com/wp-content/uploads/2025/04/Tikal-National-Park-Guatemala-Centroamerica-03.webp" alt="Tikal">
+<span>Tikal</span>
+</div>
+
+<div class="city-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOcTj3BqA1Xjs7ZcfJn7gamWFTWrczxMg-Nw&s" alt="Palenque">
+<span>Palenque</span>
+</div>
+
+</div>
+
+</div>
+
+<footer>Nie wyjaśnione zagadki starożytności</footer>
+
+</body>
+</html>

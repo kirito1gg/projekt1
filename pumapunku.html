@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puma Punku</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia,serif;
+}
+
+body{
+background:#0e0c0a;
+color:#e8dcc6;
+line-height:1.8;
+}
+
+/* ЛЕЙАУТ */
+.wrapper{
+display:flex;
+gap:50px;
+padding:60px;
+align-items:flex-start;
+}
+
+/* ЛЕВАЯ ЧАСТЬ */
+.content{
+flex:1;
+max-width:800px;
+}
+
+.panel{
+background:#151210;
+border:1px solid rgba(230,199,139,0.15);
+border-radius:12px;
+padding:40px;
+box-shadow:0 0 30px rgba(0,0,0,0.4);
+}
+
+h1{
+font-size:3rem;
+color:#e6c78b;
+margin-bottom:25px;
+letter-spacing:2px;
+font-weight:500;
+border-bottom:1px solid rgba(230,199,139,0.4);
+padding-bottom:10px;
+}
+
+h2{
+color:#d9b77a;
+margin:22px 0 8px;
+font-weight:500;
+}
+
+p,li{
+color:#e8dcc6;
+opacity:0.9;
+}
+
+ul{margin-left:20px;}
+
+.fact{
+margin:18px 0;
+padding:14px;
+border-left:2px solid #d9b77a;
+background:rgba(255,255,255,0.03);
+}
+
+/* ПРАВАЯ ГАЛЕРЕЯ */
+.gallery{
+width:320px;
+display:flex;
+flex-direction:column;
+gap:25px;
+position:sticky;
+top:40px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+border:1px solid rgba(230,199,139,0.2);
+box-shadow:0 0 20px rgba(0,0,0,0.6);
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+border-color:#d9b77a;
+}
+
+/* КНОПКА */
+a{
+display:inline-block;
+margin-top:25px;
+padding:10px 16px;
+border:1px solid #d9b77a;
+color:#d9b77a;
+text-decoration:none;
+border-radius:6px;
+transition:0.3s;
+}
+
+a:hover{
+background:#d9b77a;
+color:#0e0c0a;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+font-size:0.85rem;
+color:rgba(232,220,198,0.6);
+border-top:1px solid rgba(255,255,255,0.05);
+background:#0b0908;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<!-- ЛЕВО -->
+<div class="content">
+<div class="panel">
+
+<h1>Puma Punku</h1>
+
+<h2>🏔 Co to jest?</h2>
+<p>Puma Punku to część kompleksu Tiahuanaco w Boliwii, położona na wysokości ponad 3800 metrów.</p>
+
+<h2>🧱 Precyzja kamieni</h2>
+<p>Bloki kamienne są tak dokładnie obrobione, że idealnie do siebie pasują bez zaprawy.</p>
+
+<div class="fact">
+<b>Fakt:</b> Niektóre bloki ważą ponad 100 ton.
+</div>
+
+<h2>🧠 Teorie</h2>
+<ul>
+<li>Zaginiona cywilizacja</li>
+<li>Nieznane technologie obróbki kamienia</li>
+<li>Centrum religijne</li>
+<li>Niedokończona budowa</li>
+</ul>
+
+<h2>❓ Tajemnica</h2>
+<p>Największą zagadką pozostaje sposób transportu i obróbki ogromnych bloków.</p>
+
+<a href="index.html">Powrót</a>
+
+</div>
+</div>
+
+<!-- ПРАВО -->
+<div class="gallery">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK8ikVuN_dSZKcIvLzxe15D0wUTKcg1Cw2_w&s" alt="Puma Punku">
+<img src="https://i.ytimg.com/vi/yakPwg4Y3no/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDI73GxeF0De8Dwwy7QpYc-jIiFQw" alt="Stone blocks">
+</div>
+
+</div>
+
+<footer>Nie wyjaśnione zagadki starożytności</footer>
+
+</body>
+</html>
